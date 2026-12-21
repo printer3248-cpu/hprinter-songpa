@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://songpa.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:1d8c12d5f9d6d5c0443feee6e8b4952e0a0731e819597941ebec32a0b69d8a6a:52/+Ob5WPIdvMu1wVX31Ew==
